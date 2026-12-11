@@ -11,3 +11,5 @@ Base de données MySQL pour le restaurant Tifosi (focaccias, ingrédients, boiss
 1. Lancer 01_schema.sql dans MySQL Workbench
 2. Lancer 02_insertion.sql
 3. Lancer 03_requetes.sql
+
+- donnees/ : les 4 fichiers Excel (focaccia, ingredient, boisson, marque) utilisés pour les données de test
